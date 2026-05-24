@@ -4,19 +4,21 @@ A web-based expense tracking application built with Flask and SQLite.
 
 ## Why I Am Building This
 
-I am building this project as part of my learning journey to understand how to build real-world web applications using Python and Flask. The goal is to go beyond theory and get hands-on experience with:
+AI tools are changing how developers write code — and I didn't want to just read about it. I wanted to actually feel it.
 
-- Building a full-stack web app from scratch
-- Working with databases (SQLite)
-- User authentication (register, login, logout)
-- CRUD operations (add, edit, delete expenses)
-- Using AI tools like Claude Code in a real development workflow
+This project is my hands-on attempt to learn **Claude Code** (Anthropic's AI coding assistant) by building something real, not just running toy examples. The idea is simple: if I build a complete web app entirely using Claude Code as my coding partner, I'll understand exactly where it helps, where it falls short, and how to use it effectively in a real workflow.
+
+I picked an Expense Tracker because it covers all the fundamentals — database design, user auth, CRUD, frontend templating — without being so complex that the AI tooling becomes the bottleneck. It's the perfect size project to learn from.
+
+By the end of this, I want to be someone who doesn't just use AI as an autocomplete but actually knows how to *collaborate* with it to ship things faster and smarter.
 
 ## Who I Am Following
 
-This project is being built by following the **CampusX Claude Code Playlist** — a step-by-step series that teaches how to build projects using Claude Code (Anthropic's AI coding assistant). The playlist covers how to use AI effectively as a developer tool during real project development.
+I'm following **Nitesh Singh Sir's** Claude Code series on [CampusX](https://www.youtube.com/@campusx-official) — one of the most practical and no-nonsense tech educators out there. This project is built step-by-step alongside that playlist.
 
-> Channel: [CampusX](https://www.youtube.com/@campusx-official)
+If you're also learning Claude Code or AI-assisted development, I'd highly recommend starting there.
+
+> Channel: [CampusX on YouTube](https://www.youtube.com/@campusx-official)
 
 ## Tech Stack
 
